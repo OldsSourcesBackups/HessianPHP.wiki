@@ -5,7 +5,7 @@ HessianPHP 2 is a library that implements the Hessian binary web services protoc
 > "The Hessian binary web service protocol makes web services usable without requiring a
 > large framework, and without learning yet another alphabet soup of protocols. Because it
 > is a binary protocol, it is well-suited to sending binary data without any need to
-> extend the protocol with attachments." (from Caucho web site)
+> extend the protocol with attachments." (from [Caucho web site](http://hessian.caucho.com/))
 
 Hessian was created by Caucho Technology in the Java programming language. This protocol was designed to be fast and simple to learn and use. It uses HTTP as transport by sending and receiving POST requests to remote services.
 
