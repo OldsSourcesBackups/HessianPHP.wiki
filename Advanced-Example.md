@@ -1,4 +1,4 @@
-# Advanced example #
+# Introduction #
 
 In this example, you will see how to correctly map remote types to local types and how to use the advanced object filtering options to transform an object into another automatically.
 
