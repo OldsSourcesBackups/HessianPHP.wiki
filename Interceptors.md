@@ -1,4 +1,4 @@
-## Interceptors ##
+## Introduction ##
 
 With Interceptors, you can perform custom operations around the execution of remote communication, in both clients and services.
 
