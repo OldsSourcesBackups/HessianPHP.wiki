@@ -1,4 +1,4 @@
-# Mapping types #
+# Introduction #
 
 Most of the objects that are sent and received using the Hessian protocol contain a type, namely a class name attached to them. In strongly typed implementations, this type is used to correctly create instances of this objects, but in dynamic languages like PHP this is not mandatory.
 
